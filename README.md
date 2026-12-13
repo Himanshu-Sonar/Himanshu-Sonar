@@ -32,42 +32,52 @@ MCA Graduate (2026) passionate about Cloud Computing, DevOps, and Infrastructure
 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
+01. TaskFlow – Three-Tier Application Deployment
+A containerized three-tier application demonstrating automated application deployment and CI/CD integration.
 
-### 1. TaskFlow – Three-Tier Application Deployment
-- Containerized frontend, backend and database using Docker Compose.
-- Automated CI/CD using Jenkins.
-- Integrated GitHub webhooks.
-- Configured container health checks.
+Key Highlights
+- Containerized frontend, backend and database.
+- Docker Compose for multi-container orchestration.
+- Jenkins-based CI/CD pipeline.
+- GitHub webhook integration for automated builds.
+- Application deployment and container health monitoring.
+Tech Stack: Docker, Docker Compose, Jenkins, Python, MySQL, GitHub
 
-**Tech:** Docker | Docker Compose | Jenkins | Python | MySQL
+🔗 Repository: [View Project](https://github.com/Himanshu-Sonar/TaskFlow-Automated-Release-Container-Observability)
 
-🔗 [View Repository](https://github.com/Himanshu-Sonar/Jenkins-and-Doker-Compse-3-tier-app-Deployment)
+02. AI-Powered Cloud Deployment & Recovery Platform
+An AI-powered cloud automation project focused on simplifying application deployment and assisting with cloud failure analysis and recovery workflows.
 
-### 2. Automated Web Application Deployment
-- Automated website deployment using Bash scripts.
-- Configured AWS EC2 and Apache.
-- Integrated GitHub for source code retrieval.
+Key Highlights
+- AI-assisted deployment and recovery workflows.
+- Cloud infrastructure automation.
+- Deployment monitoring and failure analysis.
+- Integration of AI capabilities with cloud operations.
+Tech Stack: AWS, Python, Linux, Docker, Shell Scripting, Gemini API
 
-**Tech:** AWS EC2 | Linux | Bash | Git | Apache
+🔗 Repository: [View Project](https://github.com/Himanshu-Sonar/AI-Powered-Cloud-Deployment-Recovery-Platform)
 
-🔗 [View Repository](YOUR_DEPLOYMENT_REPOSITORY_LINK)
+### 03. Kubernetes Multi-Node Application Deployment
 
-### 3. Java Docker Demo
-- Created a custom Dockerfile for Java 17.
-- Built and executed Docker images.
-- Practised Java application containerization.
+A Kubernetes-based project focused on deploying and managing containerized applications across a multi-node cluster.
 
-**Tech:** Java | Docker
+**Key Highlights**
+- Multi-node Kubernetes cluster setup and configuration.
+- Application deployment using Kubernetes Deployments.
+- Service configuration for application accessibility.
+- Persistent Volumes (PV) and Persistent Volume Claims (PVC).
+- Horizontal Pod Autoscaling (HPA) for automatic scaling.
+- Metrics Server integration for resource monitoring.
+- Managing replicas, workloads and application availability.
 
-🔗 [View Repository](YOUR_JAVA_DOCKER_REPOSITORY_LINK)
+**Tech Stack:** Kubernetes, Docker, Linux, YAML, kubectl
+
+🔗 Repository: [View Project](https://github.com/Himanshu-Sonar/Kubernetes-Multi-Service-Application-Deployment)
 
 ---
 
 ## 📚 Currently Learning
 
-- AWS: EC2, S3, IAM, VPC, Load Balancing
-- Docker: Multi-stage builds, networking, volumes
-- Kubernetes: Deployments, Services, HPA
-- Jenkins: Declarative pipelines and CI/CD
+- Jenkins: Advance Jenkins
 - Terraform: Infrastructure as Code
